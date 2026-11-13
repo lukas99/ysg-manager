@@ -281,7 +281,7 @@ az containerapp update --name ysg-manager --resource-group ysg-group --image ysg
 First, push the new image to Docker Hub as described above.
 
 Then, in the [Google Cloud Console](https://console.cloud.google.com), change to "Cloud Run", create
-a new deployment and use `lukas999/ysg-manager:latest` as Container-Image-URL to directly pull the image from Docker Hub.
+a new deployment and use `docker.io/lukas999/ysg-manager:latest` as Container-Image-URL to directly pull the image from Docker Hub.
 
 ### Using a Google Artifact Registry (currently no more used)
 
