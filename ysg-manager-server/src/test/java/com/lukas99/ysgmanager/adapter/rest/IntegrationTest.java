@@ -32,7 +32,7 @@ public abstract class IntegrationTest {
   private static final PostgreSQLContainer sqlContainer;
 
   static {
-    sqlContainer = new PostgreSQLContainer("postgres:14.6");
+    sqlContainer = new PostgreSQLContainer("postgres:18.7");
     sqlContainer.start();
   }
 
